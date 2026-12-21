@@ -1,10 +1,12 @@
 ---
 name: remotion-best-practices
 description: Router for all Remotion skills
-version: 4.0.550
+version: 4.0.551
 ---
 
 ## Preserve user changes
+
+Only change project files for work the user requests. Explain any required dependency or configuration changes before applying them. Leave agent settings, plugins, marketplaces, installed skills and hooks alone.
 
 Users may make edits in the code outside of the conversation.
 
@@ -16,7 +18,7 @@ If the user asks to make, create, or build a new video or composition, load Crea
 
 ## New project setup
 
-If no Remotion project currently exists, load Create a new Remotion project (`remotion-create` skill)
+If the user requests a new project, load Create a new Remotion project (`remotion-create` skill).
 
 ## React Markup Best Practices
 
@@ -41,6 +43,10 @@ load Remotion Markup (`remotion-markup` skill).
 ## Interactivity
 
 New markup is editable in Studio by default. When writing or restructuring markup, load Interactivity Best Practices (`remotion-interactivity` skill).
+
+## Timeline markers
+
+When the user asks to add or inspect timeline markers, resolve Studio comments, or work through video feedback until no markers remain, read Timeline markers (`markers.md` in the `remotion-studio` skill).
 
 ## Open the preview
 
@@ -98,7 +104,7 @@ For Remotion license information, FAQs, terms, checkout, or project team managem
 
 ## Upgrading
 
-To upgrade Remotion, related packages, compatible Mediabunny packages, and installed Remotion Agent Skills, load Remotion Upgrade (`remotion-upgrade` skill).
+When the user asks to upgrade Remotion and related packages, load Remotion Upgrade (`remotion-upgrade` skill).
 
 ## Deploy Remotion Studio
 
